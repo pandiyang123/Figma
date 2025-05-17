@@ -1,5 +1,8 @@
 # Ex09 Event Registration Web Application
-## Date:15/12/2024
+
+NAME : MOHAMED NIZAMUDDIN A
+
+REG NO : 212224040194
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -65,14 +68,14 @@ Figma
 
 ## OUTPUT:
 
-![alt text](image-3.png)
+![image-3](https://github.com/user-attachments/assets/5dcba080-1a14-4fa3-b2f4-c88e74c11996)
 
-![alt text](image-2.png)
+![image-2](https://github.com/user-attachments/assets/29062df8-5f23-4c3b-968e-ce17c17e7aa4)
 
-![alt text](image-1.png)
+![image-1](https://github.com/user-attachments/assets/7dd696a2-5d16-4531-80b1-7f366893a8a3)
 
-![alt text](image.png)
 
+![image](https://github.com/user-attachments/assets/43163d3c-6ffe-40bf-bad7-b729236e4456)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
